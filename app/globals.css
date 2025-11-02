@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Basic resets and guardin theme */
+html, body, #__next { height: 100%; }
+body {
+  font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background-color: white;
+  color: #0f1724;
+}
+
+/* simple container */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+.hero-bg { background: linear-gradient(180deg, rgba(13,42,78,0.06), rgba(224,230,237,0.02)); }

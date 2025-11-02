@@ -1,0 +1,12 @@
+# Ignore node_modules
+node_modules/
+.next/
+.env
+*.log
+.DS_Store
+
+# Vercel and build folders
+.vercel
+out/
+dist/
+build/
