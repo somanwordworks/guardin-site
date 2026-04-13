@@ -54,7 +54,7 @@ export default function RootLayout({ children }) {
                               className="h-10 w-auto"
                           />
                           <div className="text-sm">
-                              © 2025 <span className="font-semibold">GuardIn</span> by Pagami Group — Operating in India, UAE & USA
+                              © 2025 <span className="font-semibold">GuardIn</span> by Unique Datacom — Operating in India, UAE & USA
                           </div>
                       </div>
 
