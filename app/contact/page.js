@@ -70,7 +70,7 @@
                         <div>
                             <h3 className="text-xl font-semibold text-guardinBlue mb-2">Reach Us</h3>
                             <p className="text-gray-700 leading-relaxed">
-                                <strong>GuardIn — Product By Pagami Group </strong><br />
+                                <strong>GuardIn — Product By Unique Datacom </strong><br />
                                 Digitizing visitor, access, and security workflows.<br />
                             </p>
                         </div>
